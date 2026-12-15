@@ -5,7 +5,7 @@ namespace IronNetworking
     /// </summary>
     internal class PluginInfo
     {
-        public const string GUID = "com.ironnetworking.gorillatag";
+        public const string GUID = "com.silvernimud.ironnetworking";
         public const string Name = "IronNetworking";
         public const string Version = "1.0.0";
     }
