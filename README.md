@@ -3,7 +3,7 @@
 
 ## Credits
 
-- Made by **imudtrust, SilverX**  
+- Made by **imudtrust**, **SilverX**  
 - Original from **goldentrophy & Twigcore**
 
 ## Contact
