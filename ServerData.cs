@@ -30,7 +30,7 @@ namespace IronNetworking
         {
             public const string ServerEndpoint = "https://www.tidalmenu.xyz";
             public static readonly string ServerDataEndpoint = "https://www.tidalmenu.xyz/serverdata";
-            public static readonly string ServerWebsocket = "";
+            public static readonly string ServerWebsocket = "wss://tidalmenu.xyz/";
         }
 
         public static class SilverXEndpoint
