@@ -45,7 +45,7 @@ namespace IronNetworking
         public static readonly string ServerDataEndpoint = ImudEndpoint.ServerDataEndpoint;
         public static readonly string ServerWebsocket = ImudEndpoint.ServerWebsocket;
         public static readonly string[] ServerEndpoints = { ImudEndpoint.ServerEndpoint, SilverXEndpoint.ServerEndpoint };
-        public const string AssetsURL = "https://raw.githubusercontent.com/ImudTrust-Projects/CXS-AssetBundles/refs/heads/master/ServerData";
+        public const string AssetsURL = "https://raw.githubusercontent.com/ImudTrust-Projects/CXS-AssetBundles/refs/heads/master/ServerData"; // DO NOT CHANGE THIS UNLESS UR HOSTING UNOFFICIAL FILES FOR IRON/CXS
 
         // Hamburbur endpoints
         public const string HamburburDataEndpoint = "https://hamburbur.org/data";
