@@ -25,7 +25,7 @@ namespace IronNetworking
         public static readonly bool ServerDataEnabled = true;  // Disables IronNetworking, telemetry, and admin panel
         public static bool DisableTelemetry = false; // Disables telemetry data being sent to the server
 
-        // Server endpoints. Fill in each endpoint to load from it.
+        // Server endpoints. Fill in each endpoint to load from it. These should not be modifed without hosting a custom server like CloudFlare or Vercel.
         public static class ImudEndpoint
         {
             public const string ServerEndpoint = "https://www.tidalmenu.xyz";
